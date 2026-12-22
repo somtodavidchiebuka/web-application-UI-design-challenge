@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>TradeBeta - Stock Trading Dashboard</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TradeBeta stock trading application">
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- MAIN CONTAINER -->
+    <div class="main-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2 class="logo">TradeBeta</h2>
+
+            <nav>
+                <ul>
+                    <li><a href="#">Dashboard</a></li>
+                    <li><a href="#">Markets</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Transactions</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP NAVIGATION -->
+            <header class="top-navigation">
+
+                <h2>Dashboard</h2>
+
+                <div class="user-profile">
+                    <input type="search" placeholder="Search stocks...">
+                    <p>Welcome, Trader</p>
+                </div>
+
+            </header>
+
+
+            <!-- PORTFOLIO SECTION -->
+            <section class="portfolio-section">
+
+                <div class="portfolio-card">
+
+                    <p>Total Portfolio Balance</p>
+
+                    <h1>$24,850.00</h1>
+
+                    <p class="profit">+8.42% this month</p>
+
+                </div>
+
+                <div class="portfolio-card">
+
+                    <p>Total Investment</p>
+
+                    <h1>$20,000.00</h1>
+
+                    <p>Invested capital</p>
+
+                </div>
+
+                <div class="portfolio-card">
+
+                    <p>Total Profit</p>
+
+                    <h1>$4,850.00</h1>
+
+                    <p class="profit">+24.25% overall</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- MARKET OVERVIEW -->
+            <section class="market-section">
+
+                <h2>Market Overview</h2>
+
+                <div class="market-card">
+
+                    <h3>Apple (AAPL)</h3>
+
+                    <h2>$273.00</h2>
+
+                    <p class="profit">+1.8%</p>
+
+                </div>
+
+                <div class="market-card">
+
+                    <h3>Nvidia (NVDA)</h3>
+
+                    <h2>$180.00</h2>
+
+                    <p class="profit">+2.4%</p>
+
+                </div>
+
+                <div class="market-card">
+
+                    <h3>Tesla (TSLA)</h3>
+
+                    <h2>$450.00</h2>
+
+                    <p class="loss">-0.6%</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- STOCK TABLE -->
+            <section class="stock-section">
+
+                <h2>My Watchlist</h2>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Stock</th>
+                            <th>Price</th>
+                            <th>Change</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Apple</td>
+                            <td>$273.00</td>
+                            <td class="profit">+1.8%</td>
+                            <td><button>View</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Nvidia</td>
+                            <td>$180.00</td>
+                            <td class="profit">+2.4%</td>
+                            <td><button>View</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Tesla</td>
+                            <td>$450.00</td>
+                            <td class="loss">-0.6%</td>
+                            <td><button>View</button></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
