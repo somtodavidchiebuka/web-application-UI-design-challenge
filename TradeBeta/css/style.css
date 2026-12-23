@@ -322,3 +322,60 @@ button:hover {
 .trading-card {
     width: 100%;
 }
+
+
+/* TRANSACTION HISTORY */
+
+.transaction-section {
+    margin-bottom: 40px;
+}
+
+.transaction-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.transaction-table {
+    width: 100%;
+    overflow-x: auto;
+    background-color: #1E293B;
+    border-radius: 10px;
+}
+
+.transaction-table table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.transaction-table th,
+.transaction-table td {
+    padding: 18px;
+    text-align: left;
+    border-bottom: 1px solid #334155;
+}
+
+.transaction-table th {
+    color: #94A3B8;
+    font-size: 14px;
+}
+
+.transaction-table td {
+    font-size: 14px;
+}
+
+.transaction-table tr:last-child td {
+    border-bottom: none;
+}
+
+.transaction-heading button {
+    background-color: #334155;
+    color: white;
+}
+
+.transaction-heading button:hover {
+    background-color: #22C55E;
+    color: #0F172A;
+}
