@@ -379,3 +379,159 @@ button:hover {
     background-color: #22C55E;
     color: #0F172A;
 }
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 550px) {
+
+    /* MAIN CONTAINER */
+
+    .main-container {
+        flex-direction: column;
+    }
+
+
+    /* MOBILE SIDEBAR */
+
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    .sidebar ul {
+        display: flex;
+        gap: 10px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding-bottom: 10px;
+    }
+
+    .sidebar li {
+        margin-bottom: 0;
+    }
+
+    .sidebar a {
+        display: block;
+        background-color: #1E293B;
+        padding: 10px 15px;
+        border-radius: 5px;
+    }
+
+
+    /* MAIN CONTENT */
+
+    .main-content {
+        padding: 15px;
+        width: 100%;
+    }
+
+
+    /* TOP NAVIGATION */
+
+    .top-navigation {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .user-profile {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .user-profile input {
+        width: 100%;
+    }
+
+
+    /* PORTFOLIO */
+
+    .portfolio-section {
+        flex-direction: column;
+    }
+
+    .portfolio-card {
+        width: 100%;
+    }
+
+
+    /* MARKET CARDS */
+
+    .market-card {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+
+    /* CHART */
+
+    .chart-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .chart-filters {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .chart-container {
+        height: 180px;
+    }
+
+
+    /* TRADING */
+
+    .trading-container {
+        flex-direction: column;
+    }
+
+    .trading-card {
+        width: 100%;
+    }
+
+
+    /* TABLES */
+
+    .stock-section {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 500px;
+    }
+
+    .transaction-table {
+        overflow-x: auto;
+    }
+
+}
+
+/* TOUCH FRIENDLY CONTROLS */
+
+button,
+.sidebar a,
+input,
+select {
+    min-height: 44px;
+}
+
+button {
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #22C55E;
+}
+
+.sidebar a:hover {
+    background-color: #1E293B;
+}
